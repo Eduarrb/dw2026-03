@@ -4,6 +4,12 @@
         display: grid;
         grid-template-columns: repeat(4, 1fr);
         gap: 2rem;
+        @media only screen and (max-width: v.$bp-extraLarge) {
+            grid-template-columns: repeat(2, 1fr);
+        }
+        @media only screen and (max-width: v.$bp-medium) {
+            grid-template-columns: 1fr;
+        }
         &__card {
             border: .2rem solid v.$color-gray-light;
             border-radius: 2rem;

@@ -1,19 +1,31 @@
 @use '../base/variables' as v;
 .header {
+    padding-top: 9rem;
     &__container {
         background-image: url('../img/hero.webp');
         background-position: center;
         background-size: cover;
         border-radius: 2rem;
+        @media only screen and (max-width: v.$bp-medium) {
+            text-align: center;
+            background-position: left;
+        }
         &--titulo {
             font-size: 6.2rem;
             font-family: v.$font-inter;
             color: v.$color-primary;
+            @media only screen and (max-width: v.$bp-large) {
+                font-size: 5rem;
+            }
+            @media only screen and (max-width: v.$bp-medium) {
+                font-size: 4rem;
+            }
         }
         &--parrafo {
             font-size: 1.4rem;
             font-family: v.$font-manrope;
             color: v.$color-primary;
+            
         }
     }
 }

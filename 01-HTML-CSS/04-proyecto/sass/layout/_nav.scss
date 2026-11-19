@@ -1,6 +1,10 @@
 @use '../base/variables' as v;
 
 .nav {
+    position: fixed;
+    width: 100%;
+    background-color: white;
+    box-shadow: 0 -.5rem 3rem rgba(black, .1);
     &__container {
         display: flex;
         justify-content: space-between;
@@ -13,12 +17,31 @@
         }
         &__menu {
             display: flex;
+            @media only screen and (max-width: v.$bp-medium) {
+                position: absolute;
+                background-color: v.$color-primary;
+                flex-direction: column;
+                top: 0;
+                left: -35%;
+                height: 100vh;
+                justify-content: center;
+                width: 35%;
+                transition: all .5s;
+                &.active {
+                    left: 0;
+                    transition: all .5s;
+                }
+            }
             &--link {
                 font-size: 1.4rem;
                 color: v.$color-primary;
                 font-family: v.$font-manrope;
                 padding: 1.5rem 2rem;
                 font-weight: 500;
+                @media only screen and (max-width: v.$bp-medium) {
+                    color: v.$color-blanco;
+                    font-size: 2.4rem;
+                }
                 &::after {
                     content: '';
                     width: 100%;
@@ -34,6 +57,21 @@
                         background-color: v.$color-azul-intenso;
                     }
                 }
+            }
+        }
+        &__iconMenu {
+            font-size: 1.6rem;
+            width: 3rem;
+            height: 3rem;
+            border: .1rem solid v.$color-primary-light;
+            border-radius: .5rem;
+            display: none;
+            justify-content: center;
+            align-items: center;
+            cursor: pointer;
+            color: v.$color-primary;
+            @media only screen and (max-width: v.$bp-medium) {
+                display: flex;
             }
         }
         &__iconBox {
