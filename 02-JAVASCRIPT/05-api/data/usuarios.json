@@ -1,0 +1,27 @@
+{
+    "usuario01": {
+        "nombre": "Eduardo",
+        "apellido": "Arroyo",
+        "edad": 15,
+        "pais": "Perú",
+        "casado": true,
+        "skills": ["php", "js", "nodejs"]
+    },
+    "usuario02": {
+        "nombre": "Sofia",
+        "apellido": "Casa",
+        "edad": 25,
+        "pais": "Colombia",
+        "casado": false,
+        "skills": ["html", "js", "react"]
+    },
+    "usuario03": {
+        "nombre": "Hans",
+        "apellido": "Franco",
+        "edad": 19,
+        "pais": "Argentia",
+        "casado": false,
+        "skills": ["html", "js", "react", "mongodb", "mysql"],
+        "altura": 1.76
+    }
+}
