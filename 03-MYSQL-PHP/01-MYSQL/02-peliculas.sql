@@ -37,4 +37,52 @@ INSERT INTO peliculas (peli_nombre, peli_genero, peli_estreno, peli_duracion, pe
 
 SELECT * FROM peliculas WHERE peli_genero = "Acción"
 
+CREATE TABLE actores (
+    act_id INT UNSIGNED PRIMARY KEY NOT NULL AUTO_INCREMENT,
+    act_nombres VARCHAR(100) NOT NULL,
+    act_apellidos VARCHAR(100) NOT NULL
+)
+
+INSERT INTO actores (act_nombres, act_apellidos) VALUES
+    ("Al", "Pacino"),
+    ("Marlon", "Brandon"),
+    ("Leonardo", "DiCaprio"),
+    ("Kate", "Winslet"),
+    ("Chris", "Evans"),
+    ("Robert", "Downey Jr."),
+    ("Christian", "Bale"),
+    ("Morgan", "Freeman"),
+    ("Carrie-Anne", "Moss"),
+    ("keanu", "Reeves")
+
+CREATE TABLE personajes (
+    per_peli_id INT UNSIGNED NOT NULL,
+    per_act_id INT UNSIGNED NOT NULL,
+    per_nombre VARCHAR(100) NOT NULL
+)
+
+INSERT INTO personajes (per_peli_id, per_act_id, per_nombre) VALUES
+    (1, 1, "Michael Corleone"),
+    (1, 2, "Vito Corleone"),
+    (2, 3, "Jack Dawson"),
+    (2, 4, "Rose DeWitt Bukater"),
+    (4, 5, "Steve Rogers / Captain America"),
+    (4, 6, "Tony Stark / Iron Man"),
+    (6, 7, "Bruce Wayne / Batman"),
+    (6, 8, "Lucius Fox"),
+    (8, 9, "Trinity"),
+    (8, 10, "Neo")
+
+SELECT * FROM peliculas, personajes WHERE peli_id = per_peli_id
+
+SELECT * FROM actores, personajes WHERE act_id = per_act_id
+
+-- REFRENCIAS ENTRE TABLAS O ALIAS DE TABLAS
+SELECT * FROM peliculas, personajes WHERE peliculas.peli_id = personajes.per_peli_id
+
+SELECT * FROM actores, personajes WHERE actores.act_id = personajes.per_act_id
+
+SELECT * FROM peliculas peli, personajes per WHERE peli.peli_id = per.per_peli_id
+
+SELECT * FROM peliculas a, personajes b WHERE a.peli_id = b.per_peli_id
 
