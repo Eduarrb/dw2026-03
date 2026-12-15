@@ -16,7 +16,27 @@
         </div>
         <div class="row justify-content-center">
             <h2 class="col-md-12 text-center mb-4">Agregar nueva película</h2>
-            <form class="col-md-6">
+            <pre>
+                <?php
+                    if($_SERVER['REQUEST_METHOD'] === 'POST') {
+                        // var_dump($_POST);
+                        $peli_nombre = $_POST['peli_nombre'];
+                        $peli_genero = $_POST['peli_genero'];
+                        $peli_estreno = $_POST['peli_estreno'];
+                        $peli_duracion = $_POST['peli_duracion'];
+                        $peli_restricciones = $_POST['peli_restricciones'];
+                        $peli_dire_id = $_POST['peli_dire_id'];
+                        $peli_img = $_POST['peli_img'];
+
+                        $query = "INSERT INTO peliculas (peli_nombre, peli_img, peli_genero, peli_estreno, peli_duracion, peli_restricciones, peli_dire_id) VALUES ('$peli_nombre', '$peli_img', '$peli_genero', '$peli_estreno', $peli_duracion, '$peli_restricciones', $peli_dire_id)";
+
+                        $res = mysqli_query($con, $query);
+                    }
+                ?>
+
+            </pre>
+
+            <form class="col-md-6" method="post">
                 <div class="form-group">
                     <label for="peli_nombre">Nombre de la película</label>
                     <input type="text" class="form-control" id="peli_nombre" name="peli_nombre">
@@ -24,6 +44,40 @@
                 <div class="form-group">
                     <label for="peli_genero">Género de la película</label>
                     <input type="text" class="form-control" id="peli_genero" name="peli_genero">
+                </div>
+                <div class="form-group">
+                    <label for="peli_estreno">Fecha de estreno</label>
+                    <input type="date" class="form-control" id="peli_estreno" name="peli_estreno">
+                </div>
+                <div class="form-group">
+                    <label for="peli_duracion">Duración</label>
+                    <input type="number" class="form-control" id="peli_duracion" name="peli_duracion" min="20" max="240">
+                </div>
+                <div class="form-group">
+                    <label for="peli_restricciones">Restricciones</label>
+                    <input type="text" class="form-control" id="peli_restricciones" name="peli_restricciones">
+                </div>
+                <div class="form-group">
+                    <label for="peli_dire_id">Director</label>
+                    <?php 
+                        $dire_query = "SELECT * FROM directores";
+                        $dire_res = mysqli_query($con, $dire_query);
+                    ?>
+                    <select name="peli_dire_id" id="peli_dire_id" class="form-control">
+                        <option value="" selected disabled>- Selecciona un director -</option>
+                        <?php while($dire_fila = mysqli_fetch_assoc($dire_res)) : ?>
+                            <option value="<?php echo $dire_fila['dire_id']; ?>">
+                                <?php echo $dire_fila['dire_nombres'] . " " . $dire_fila['dire_apellidos']; ?>
+                            </option>
+                        <?php endwhile; ?>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="peli_img">Imagen desde una url</label>
+                    <input type="text" class="form-control" id="peli_img" name="peli_img">
+                </div>
+                <div class="form-group">
+                    <button type="submit" class="btn btn-success">Guardar</button>
                 </div>
             </form>
         </div>
