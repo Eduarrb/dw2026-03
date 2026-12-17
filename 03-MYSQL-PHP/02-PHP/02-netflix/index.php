@@ -21,10 +21,10 @@
                 $res = mysqli_query($con, $query);
             ?>
             
-            <?php while($fila = mysqli_fetch_assoc($res)) : // { ?>
+            <?php while($fila = mysqli_fetch_assoc($res)) : ?>
 
                 <article class="col-md-3 mb-4">
-                    <img src="https://m.media-amazon.com/images/S/pv-target-images/de5c375a3a73f93e7a3bdf4c5c0f6a13cd984defd23429a7a56ff0572beb1482.jpg" alt="La odisea" width="100%">
+                    <img src="<?php echo $fila['peli_img']; ?>" alt="<?php echo $fila['peli_nombre']; ?>" width="100%">
                     <h4>
                         <?php echo $fila['peli_nombre']; ?>
                     </h4>
@@ -38,12 +38,12 @@
                         <strong>Rating:</strong> <?php echo $fila['peli_restricciones']; ?>
                     </div>
                     <div>
-                        <a href="#" class="btn btn-warning">editar</a>
-                        <a href="#" class="btn btn-danger">borrar</a>
+                        <a href="edit.php?id=<?php echo $fila['peli_id']; ?>" class="btn btn-warning">editar</a>
+                        <a href="borrar.php?id=<?php echo $fila['peli_id']; ?>" class="btn btn-danger">borrar</a>
                     </div>
                 </article>
 
-            <?php endwhile; // } ?>
+            <?php endwhile; ?>
 
         </div>
     </section>

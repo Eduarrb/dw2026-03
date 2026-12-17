@@ -1,0 +1,64 @@
+@use "../base/variables" as v;
+
+.footer {
+    &__container {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        background-color: v.$color-gray-light;
+        border-radius: 2rem;
+        @media only screen and (max-width: v.$bp-large) {
+            grid-template-columns: repeat(2, 1fr);
+            row-gap: 2rem;
+        }
+        @media only screen and (max-width: v.$bp-small) {
+            grid-template-columns: 1fr;
+            text-align: center;
+            row-gap: 3rem;
+        }
+        &__box {
+            padding-left: 5rem;
+            padding-right: 5rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            img {
+                width: 100%;
+                display: block;
+            }
+            h4, p, a {
+                font-family: v.$font-manrope;
+            }
+            p {
+                font-size: 1.4rem;
+            }
+            &--titulo {
+                font-size: 1.8rem;
+                font-weight: 900;
+                margin-bottom: 1rem;
+            }
+            &__cajaEnlaces {
+                display: flex;
+                flex-direction: column;
+                a {
+                    color: v.$color-primary-light;
+                    font-size: 1.6rem;
+                    font-weight: 600;
+                    &:not(:last-child) {
+                        margin-bottom: .5rem;
+                    }
+                }
+            }
+            &__redes {
+                display: flex;
+                column-gap: 1.5rem;
+                @media only screen and (max-width: v.$bp-small) {
+                    justify-content: center;
+                }
+                a {
+                    font-size: 2.4rem;
+                    color: v.$color-primary-light;
+                }
+            }
+        }
+    }
+}

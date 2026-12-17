@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Productos | MobiKit Admin</title>
+		<link rel="stylesheet" href="../css/estilos.css" />
+		<link rel="stylesheet" href="../css/plantillas.css" />
+	</head>
+	<body>
+		<div class="admin-shell">
+			<aside class="admin-sidebar">
+				<img class="admin-sidebar__logo" src="../img/logo.webp" alt="MobiKit" /><a class="admin-sidebar__link" href="index.html">Dashboard</a><a class="admin-sidebar__link admin-sidebar__link--active" href="productos.html">Productos</a
+				><a class="admin-sidebar__link" href="compras.html">Compras</a><a class="admin-sidebar__link" href="../index.html">Ver tienda</a>
+			</aside>
+			<main class="admin-main">
+				<header class="page__header">
+					<div>
+						<h1 class="page__title">Productos</h1>
+						<p class="page__subtitle">Administra el catálogo de MobiKit.</p>
+					</div>
+					<button class="btn btn-secondary" type="button">+ Nuevo producto</button>
+				</header>
+				<section class="panel">
+					<div class="table-wrap">
+						<table class="table">
+							<thead>
+								<tr>
+									<th>Producto</th>
+									<th>Categoría</th>
+									<th>Precio</th>
+									<th>Stock</th>
+									<th>Acciones</th>
+								</tr>
+							</thead>
+							<tbody>
+								<tr>
+									<td>Funda de silicona premium</td>
+									<td>Fundas</td>
+									<td>S/ 20.00</td>
+									<td>35</td>
+									<td><button class="btn btn-compra" type="button">Editar</button> <button class="btn btn-compra" type="button">Eliminar</button></td>
+								</tr>
+								<tr>
+									<td>Cargador rápido USB-C</td>
+									<td>Cargadores</td>
+									<td>S/ 45.00</td>
+									<td>18</td>
+									<td><button class="btn btn-compra" type="button">Editar</button> <button class="btn btn-compra" type="button">Eliminar</button></td>
+								</tr>
+							</tbody>
+						</table>
+					</div>
+				</section>
+			</main>
+		</div>
+	</body>
+</html>

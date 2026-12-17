@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="es">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Productos | MobiKit</title>
+		<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&family=Manrope:wght@400;600;700;800&display=swap" />
+		<link rel="stylesheet" href="css/estilos.css" />
+		<link rel="stylesheet" href="css/plantillas.css" />
+	</head>
+	<body>
+		<nav class="nav">
+			<div class="nav__container container pl-2 pr-2">
+				<a href="index.html" class="nav__container__logoBox"><img src="img/logo.webp" alt="MobiKit" class="nav__container__logoBox--img" /></a>
+				<div class="nav__container__menu">
+					<a href="index.html" class="nav__container__menu--link">Inicio</a><a href="productos.html" class="nav__container__menu--link">Productos</a><a href="contacto.html" class="nav__container__menu--link">Contacto</a>
+				</div>
+				<a href="carrito.html" class="nav__container__iconBox">🛒</a>
+			</div>
+		</nav>
+		<main class="page container pl-4 pr-4">
+			<header class="page__header">
+				<div>
+					<h1 class="page__title">Productos</h1>
+					<p class="page__subtitle">Encuentra accesorios que combinan contigo.</p>
+				</div>
+			</header>
+			<div class="layout">
+				<aside class="panel filters">
+					<h2 class="panel__title">Filtrar productos</h2>
+					<div class="field"><label class="field__label" for="search">Buscar</label><input class="field__input" id="search" type="search" placeholder="Ej. funda" /></div>
+					<div class="field">
+						<label class="field__label" for="category">Categoría</label
+						><select class="field__select" id="category">
+							<option>Todas</option>
+							<option>Fundas</option>
+							<option>Cargadores</option>
+							<option>Audífonos</option>
+						</select>
+					</div>
+					<div class="field">
+						<label class="field__label" for="price">Ordenar por</label
+						><select class="field__select" id="price">
+							<option>Más relevantes</option>
+							<option>Menor precio</option>
+							<option>Mayor precio</option>
+						</select>
+					</div>
+					<button class="btn btn-secondary" type="button">Aplicar filtros</button>
+				</aside>
+				<section class="products-grid">
+					<article class="product-card">
+						<div class="product-card__media"><img src="img/funda.webp" alt="Funda de silicona premium" /></div>
+						<div class="product-card__body">
+							<h2 class="product-card__name">Funda de silicona premium</h2>
+							<p class="product-card__meta">S/ 20.00</p>
+							<a class="btn btn-compra" href="producto.html">Ver producto →</a>
+						</div>
+					</article>
+					<article class="product-card">
+						<div class="product-card__media"><img src="img/funda.webp" alt="Funda protectora azul" /></div>
+						<div class="product-card__body">
+							<h2 class="product-card__name">Funda protectora azul</h2>
+							<p class="product-card__meta">S/ 25.00</p>
+							<a class="btn btn-compra" href="producto.html">Ver producto →</a>
+						</div>
+					</article>
+					<article class="product-card">
+						<div class="product-card__media"><img src="img/funda.webp" alt="Funda transparente" /></div>
+						<div class="product-card__body">
+							<h2 class="product-card__name">Funda transparente</h2>
+							<p class="product-card__meta">S/ 18.00</p>
+							<a class="btn btn-compra" href="producto.html">Ver producto →</a>
+						</div>
+					</article>
+				</section>
+			</div>
+		</main>
+	</body>
+</html>
+<!-- footer insertion pending -->
+<footer class="footer">
+	<div class="footer__container container pt-3 pb-3">
+		<div class="footer__container__box">
+			<img src="img/logo.png" alt="Logo MobiKit" />
+			<p>Accesorios móviles de calidad para tu día a día</p>
+		</div>
+		<div class="footer__container__box">
+			<h4 class="footer__container__box--titulo">Enlaces</h4>
+			<div class="footer__container__box__cajaEnlaces"><a href="index.html">Inicio</a><a href="productos.html">Productos</a><a href="contacto.html">Contacto</a></div>
+		</div>
+		<div class="footer__container__box">
+			<h4 class="footer__container__box--titulo">Contacto</h4>
+			<div class="footer__container__box__cajaEnlaces"><a href="mailto:hola@mobikit.com">✉ hola@mobikit.com</a><a href="tel:+51963258741">☎ +51 963258741</a><a href="#">⌖ Lima, Perú</a></div>
+		</div>
+		<div class="footer__container__box">
+			<h4 class="footer__container__box--titulo">Síguenos</h4>
+			<div class="footer__container__box__redes"><a href="#" aria-label="Instagram">Instagram</a><a href="#" aria-label="Facebook">Facebook</a><a href="#" aria-label="YouTube">YouTube</a></div>
+		</div>
+	</div>
+</footer>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />

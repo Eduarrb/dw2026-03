@@ -1,3 +1,4 @@
+<?php ob_start(); ?>
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -31,6 +32,10 @@
                         $query = "INSERT INTO peliculas (peli_nombre, peli_img, peli_genero, peli_estreno, peli_duracion, peli_restricciones, peli_dire_id) VALUES ('$peli_nombre', '$peli_img', '$peli_genero', '$peli_estreno', $peli_duracion, '$peli_restricciones', $peli_dire_id)";
 
                         $res = mysqli_query($con, $query);
+
+                        if($res) {
+                            header("Location: ./");
+                        }
                     }
                 ?>
 
