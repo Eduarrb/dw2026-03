@@ -1,18 +1,9 @@
-<!doctype html>
-<html lang="es">
-	<head>
-		<meta charset="UTF-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-		<title>Dashboard | MobiKit Admin</title>
-		<link rel="stylesheet" href="../css/estilos.css" />
-		<link rel="stylesheet" href="../css/plantillas.css" />
-	</head>
-	<body>
-		<div class="admin-shell">
-			<aside class="admin-sidebar">
-				<img class="admin-sidebar__logo" src="../img/logo.webp" alt="MobiKit" /><a class="admin-sidebar__link admin-sidebar__link--active" href="index.html">Dashboard</a><a class="admin-sidebar__link" href="productos.html">Productos</a
-				><a class="admin-sidebar__link" href="compras.html">Compras</a><a class="admin-sidebar__link" href="../index.html">Ver tienda</a>
-			</aside>
+<?php require_once "../../resources/config.php"; ?>
+
+<?php include VIEW_ADMIN_LAYOUT . DS . "head.php"; ?>
+
+	<?php include VIEW_ADMIN_LAYOUT . DS . "aside.php"; ?>
+	
 			<main class="admin-main">
 				<header class="page__header">
 					<div>

@@ -15,5 +15,6 @@
 			referrerpolicy="no-referrer"
 		/>
 		<link rel="stylesheet" href="css/estilos.css" />
+		<link rel="stylesheet" href="css/plantillas.css" />
 	</head>
 	<body>
