@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Detalle de producto | MobiKit Admin</title>
+    <link rel="stylesheet" href="../css/estilos.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <div class="admin-shell">
+      <aside class="admin-sidebar">
+        <img class="admin-sidebar__logo" src="../img/logo.webp" alt="MobiKit" />
+        <a class="admin-sidebar__link" href="index.html">Dashboard</a>
+        <a
+          class="admin-sidebar__link admin-sidebar__link--active"
+          href="productos.html"
+          >Productos</a
+        >
+        <a class="admin-sidebar__link" href="categorias.html">Categorías</a>
+        <a class="admin-sidebar__link" href="compras.html">Compras</a>
+        <a class="admin-sidebar__link" href="../index.html">Ver tienda</a>
+      </aside>
+
+      <main class="admin-main">
+        <header class="page__header">
+          <div>
+            <p class="page__subtitle">Catálogo / Productos / Detalle</p>
+            <h1 class="page__title">Funda de silicona premium</h1>
+            <p class="page__subtitle">
+              Consulta la información y el estado del producto.
+            </p>
+          </div>
+          <a class="btn btn--outline" href="productos.html">
+            <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
+            Volver a productos
+          </a>
+        </header>
+
+        <section class="panel">
+          <div class="product-detail">
+            <div class="product-detail__media">
+              <img
+                class="product-detail__image"
+                src="../img/funda.webp"
+                alt="Funda de silicona premium"
+              />
+            </div>
+            <div class="product-detail__content">
+              <span class="product-detail__eyebrow">Fundas</span>
+              <h2 class="product-detail__title">Funda de silicona premium</h2>
+              <strong class="product-detail__price">S/ 20.00</strong>
+              <p class="product-detail__description">
+                Funda ligera con acabado antideslizante y protección para el uso
+                diario. Diseñada para mantener el acceso a todos los puertos y
+                botones del smartphone.
+              </p>
+              <div class="product-detail__meta">
+                <div class="product-detail__meta-item">
+                  <span class="product-detail__meta-label">Stock</span>
+                  <strong class="product-detail__meta-value"
+                    >35 unidades</strong
+                  >
+                </div>
+                <div class="product-detail__meta-item">
+                  <span class="product-detail__meta-label">Estado</span>
+                  <strong class="product-detail__meta-value"
+                    ><span class="badge badge--success">Publicado</span></strong
+                  >
+                </div>
+              </div>
+              <div class="product-detail__actions">
+                <a class="btn btn--outline" href="productos.html"
+                  >Volver al listado</a
+                >
+                <a
+                  class="btn btn-secondary"
+                  href="editar-producto.html?id=funda-silicona-premium"
+                >
+                  <i class="fa-solid fa-pen-to-square" aria-hidden="true"></i>
+                  Editar producto
+                </a>
+                <a
+                  class="btn btn-danger"
+                  href="eliminar-producto.html?id=funda-silicona-premium"
+                  data-delete-trigger
+                  data-delete-name="Funda de silicona premium"
+                  data-delete-id="funda-silicona-premium"
+                  data-delete-action="productos.html"
+                >
+                  <i class="fa-solid fa-trash-can" aria-hidden="true"></i>
+                  Eliminar producto
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+    <div
+      class="admin-modal"
+      data-delete-modal
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="adminDeleteTitle"
+      aria-describedby="adminDeleteDescription"
+      hidden
+    >
+      <button
+        class="admin-modal__backdrop"
+        type="button"
+        aria-label="Cerrar confirmación"
+        data-close-delete-modal
+      ></button>
+      <div class="admin-modal__dialog" role="document">
+        <div class="admin-modal__icon" aria-hidden="true">
+          <i class="fa-solid fa-triangle-exclamation"></i>
+        </div>
+        <h2 class="admin-modal__title" id="adminDeleteTitle">
+          ¿Eliminar producto?
+        </h2>
+        <p class="admin-modal__description" id="adminDeleteDescription">
+          Esta acción eliminará <strong data-delete-name></strong> del catálogo.
+          ¿Deseas continuar?
+        </p>
+        <form
+          class="admin-modal__actions"
+          data-delete-form
+          action="productos.html"
+          method="post"
+        >
+          <input type="hidden" name="id" data-delete-id />
+          <button
+            class="btn btn--outline"
+            type="button"
+            data-close-delete-modal
+          >
+            Cancelar
+          </button>
+          <button class="btn btn-danger" type="submit" data-delete-confirm>
+            <i class="fa-solid fa-trash-can" aria-hidden="true"></i>
+            Eliminar producto
+          </button>
+        </form>
+      </div>
+    </div>
+    <script src="../js/admin-delete-modal.js"></script>
+  </body>
+</html>

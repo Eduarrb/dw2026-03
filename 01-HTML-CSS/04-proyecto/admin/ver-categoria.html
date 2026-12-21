@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Detalle de categoría | MobiKit Admin</title>
+    <link rel="stylesheet" href="../css/estilos.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <div class="admin-shell">
+      <aside class="admin-sidebar">
+        <img class="admin-sidebar__logo" src="../img/logo.webp" alt="MobiKit" />
+        <a class="admin-sidebar__link" href="index.html">Dashboard</a>
+        <a class="admin-sidebar__link" href="productos.html">Productos</a>
+        <a
+          class="admin-sidebar__link admin-sidebar__link--active"
+          href="categorias.html"
+          >Categorías</a
+        >
+        <a class="admin-sidebar__link" href="compras.html">Compras</a>
+        <a class="admin-sidebar__link" href="../index.html">Ver tienda</a>
+      </aside>
+
+      <main class="admin-main">
+        <header class="page__header">
+          <div>
+            <p class="page__subtitle">Catálogo / Categorías / Detalle</p>
+            <h1 class="page__title">Fundas</h1>
+            <p class="page__subtitle">
+              Consulta la información y los productos asociados.
+            </p>
+          </div>
+          <a class="btn btn--outline" href="categorias.html">
+            <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
+            Volver a categorías
+          </a>
+        </header>
+
+        <section class="panel">
+          <div class="category-detail">
+            <div class="category-detail__item">
+              <span class="category-detail__label">Nombre</span>
+              <strong class="category-detail__value">Fundas</strong>
+            </div>
+            <div class="category-detail__item">
+              <span class="category-detail__label">Slug</span>
+              <strong class="category-detail__value">fundas</strong>
+            </div>
+            <div class="category-detail__item">
+              <span class="category-detail__label">Productos</span>
+              <strong class="category-detail__value">8</strong>
+            </div>
+            <div class="category-detail__item">
+              <span class="category-detail__label">Estado</span>
+              <strong class="category-detail__value"
+                ><span class="badge badge--success">Activa</span></strong
+              >
+            </div>
+            <p class="category-detail__description">
+              Protección y diseño para tu smartphone. Esta categoría agrupa
+              fundas resistentes, ligeras y compatibles con los principales
+              modelos.
+            </p>
+            <div class="category-detail__actions">
+              <a class="btn btn--outline" href="categorias.html"
+                >Volver al listado</a
+              >
+              <a
+                class="btn btn-secondary"
+                href="editar-categoria.html?id=fundas"
+              >
+                <i class="fa-solid fa-pen-to-square" aria-hidden="true"></i>
+                Editar categoría
+              </a>
+              <a
+                class="btn btn-danger"
+                href="eliminar-categoria.html?id=fundas"
+                data-delete-trigger
+                data-delete-name="Fundas"
+                data-delete-id="fundas"
+                data-delete-action="categorias.html"
+              >
+                <i class="fa-solid fa-trash-can" aria-hidden="true"></i>
+                Eliminar categoría
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <section class="panel">
+          <div class="admin-panel__heading">
+            <div>
+              <h2 class="panel__title">Productos de la categoría</h2>
+              <p class="admin-panel__description">
+                Productos publicados dentro de Fundas.
+              </p>
+            </div>
+            <span class="badge">8 productos</span>
+          </div>
+          <div class="table-wrap admin-category__table">
+            <table class="table">
+              <thead>
+                <tr>
+                  <th>Producto</th>
+                  <th>Precio</th>
+                  <th>Stock</th>
+                  <th>Estado</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Funda de silicona premium</td>
+                  <td>S/ 20.00</td>
+                  <td>35</td>
+                  <td><span class="badge badge--success">Publicado</span></td>
+                </tr>
+                <tr>
+                  <td>Funda transparente MagSafe</td>
+                  <td>S/ 35.00</td>
+                  <td>16</td>
+                  <td><span class="badge badge--success">Publicado</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+    </div>
+    <div
+      class="admin-modal"
+      data-delete-modal
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="adminDeleteTitle"
+      aria-describedby="adminDeleteDescription"
+      hidden
+    >
+      <button
+        class="admin-modal__backdrop"
+        type="button"
+        aria-label="Cerrar confirmación"
+        data-close-delete-modal
+      ></button>
+      <div class="admin-modal__dialog" role="document">
+        <div class="admin-modal__icon" aria-hidden="true">
+          <i class="fa-solid fa-triangle-exclamation"></i>
+        </div>
+        <h2 class="admin-modal__title" id="adminDeleteTitle">
+          ¿Eliminar categoría?
+        </h2>
+        <p class="admin-modal__description" id="adminDeleteDescription">
+          Esta acción eliminará <strong data-delete-name></strong> del catálogo.
+          ¿Deseas continuar?
+        </p>
+        <form
+          class="admin-modal__actions"
+          data-delete-form
+          action="categorias.html"
+          method="post"
+        >
+          <input type="hidden" name="id" data-delete-id />
+          <button
+            class="btn btn--outline"
+            type="button"
+            data-close-delete-modal
+          >
+            Cancelar
+          </button>
+          <button class="btn btn-danger" type="submit" data-delete-confirm>
+            <i class="fa-solid fa-trash-can" aria-hidden="true"></i>
+            Eliminar categoría
+          </button>
+        </form>
+      </div>
+    </div>
+    <script src="../js/admin-delete-modal.js"></script>
+  </body>
+</html>

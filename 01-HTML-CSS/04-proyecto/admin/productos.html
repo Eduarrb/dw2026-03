@@ -1,1 +1,188 @@
-<!doctype html><html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Productos | MobiKit Admin</title><link rel="stylesheet" href="../css/estilos.css"><link rel="stylesheet" href="../css/plantillas.css"></head><body><div class="admin-shell"><aside class="admin-sidebar"><img class="admin-sidebar__logo" src="../img/logo.webp" alt="MobiKit"><a class="admin-sidebar__link" href="index.html">Dashboard</a><a class="admin-sidebar__link admin-sidebar__link--active" href="productos.html">Productos</a><a class="admin-sidebar__link" href="compras.html">Compras</a><a class="admin-sidebar__link" href="../index.html">Ver tienda</a></aside><main class="admin-main"><header class="page__header"><div><h1 class="page__title">Productos</h1><p class="page__subtitle">Administra el catálogo de MobiKit.</p></div><button class="btn btn-secondary" type="button">+ Nuevo producto</button></header><section class="panel"><div class="table-wrap"><table class="table"><thead><tr><th>Producto</th><th>Categoría</th><th>Precio</th><th>Stock</th><th>Acciones</th></tr></thead><tbody><tr><td>Funda de silicona premium</td><td>Fundas</td><td>S/ 20.00</td><td>35</td><td><button class="btn btn-compra" type="button">Editar</button> <button class="btn btn-compra" type="button">Eliminar</button></td></tr><tr><td>Cargador rápido USB-C</td><td>Cargadores</td><td>S/ 45.00</td><td>18</td><td><button class="btn btn-compra" type="button">Editar</button> <button class="btn btn-compra" type="button">Eliminar</button></td></tr></tbody></table></div></section></main></div></body></html>
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Productos | MobiKit Admin</title>
+    <link rel="stylesheet" href="../css/estilos.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <div class="admin-shell">
+      <aside class="admin-sidebar">
+        <img
+          class="admin-sidebar__logo"
+          src="../img/logo.webp"
+          alt="MobiKit"
+        /><a class="admin-sidebar__link" href="index.html">Dashboard</a
+        ><a
+          class="admin-sidebar__link admin-sidebar__link--active"
+          href="productos.html"
+          >Productos</a
+        ><a class="admin-sidebar__link" href="categorias.html">Categorías</a
+        ><a class="admin-sidebar__link" href="compras.html">Compras</a
+        ><a class="admin-sidebar__link" href="../index.html">Ver tienda</a>
+      </aside>
+      <main class="admin-main">
+        <header class="page__header">
+          <div>
+            <h1 class="page__title">Productos</h1>
+            <p class="page__subtitle">Administra el catálogo de MobiKit.</p>
+          </div>
+          <a class="btn btn-secondary" href="nuevo-producto.html">
+            <i class="fa-solid fa-plus" aria-hidden="true"></i>
+            Nuevo producto
+          </a>
+        </header>
+        <section class="panel">
+          <div class="table-wrap">
+            <table class="table">
+              <thead>
+                <tr>
+                  <th>Producto</th>
+                  <th>Categoría</th>
+                  <th>Precio</th>
+                  <th>Stock</th>
+                  <th>Acciones</th>
+                </tr>
+              </thead>
+              <tbody id="productsTableBody">
+                <tr>
+                  <td>Funda de silicona premium</td>
+                  <td>Fundas</td>
+                  <td>S/ 20.00</td>
+                  <td>35</td>
+                  <td class="admin-product__actions">
+                    <a
+                      class="admin-action admin-action--view"
+                      href="ver-producto.html?id=funda-silicona-premium"
+                      title="Ver producto"
+                      aria-label="Ver funda de silicona premium"
+                    >
+                      <i class="fa-solid fa-eye" aria-hidden="true"></i>
+                    </a>
+                    <a
+                      class="admin-action admin-action--edit"
+                      href="editar-producto.html?id=funda-silicona-premium"
+                      title="Editar producto"
+                      aria-label="Editar funda de silicona premium"
+                    >
+                      <i
+                        class="fa-solid fa-pen-to-square"
+                        aria-hidden="true"
+                      ></i>
+                    </a>
+                    <a
+                      class="admin-action admin-action--delete"
+                      href="eliminar-producto.html?id=funda-silicona-premium"
+                      title="Eliminar producto"
+                      aria-label="Eliminar funda de silicona premium"
+                      data-delete-trigger
+                      data-delete-name="Funda de silicona premium"
+                      data-delete-id="funda-silicona-premium"
+                      data-delete-action="productos.html"
+                    >
+                      <i class="fa-solid fa-trash-can" aria-hidden="true"></i>
+                    </a>
+                  </td>
+                </tr>
+                <tr>
+                  <td>Cargador rápido USB-C</td>
+                  <td>Cargadores</td>
+                  <td>S/ 45.00</td>
+                  <td>18</td>
+                  <td class="admin-product__actions">
+                    <a
+                      class="admin-action admin-action--view"
+                      href="ver-producto.html?id=cargador-rapido-usb-c"
+                      title="Ver producto"
+                      aria-label="Ver cargador rápido USB-C"
+                    >
+                      <i class="fa-solid fa-eye" aria-hidden="true"></i>
+                    </a>
+                    <a
+                      class="admin-action admin-action--edit"
+                      href="editar-producto.html?id=cargador-rapido-usb-c"
+                      title="Editar producto"
+                      aria-label="Editar cargador rápido USB-C"
+                    >
+                      <i
+                        class="fa-solid fa-pen-to-square"
+                        aria-hidden="true"
+                      ></i>
+                    </a>
+                    <a
+                      class="admin-action admin-action--delete"
+                      href="eliminar-producto.html?id=cargador-rapido-usb-c"
+                      title="Eliminar producto"
+                      aria-label="Eliminar cargador rápido USB-C"
+                      data-delete-trigger
+                      data-delete-name="Cargador rápido USB-C"
+                      data-delete-id="cargador-rapido-usb-c"
+                      data-delete-action="productos.html"
+                    >
+                      <i class="fa-solid fa-trash-can" aria-hidden="true"></i>
+                    </a>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+    </div>
+    <div
+      class="admin-modal"
+      data-delete-modal
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="adminDeleteTitle"
+      aria-describedby="adminDeleteDescription"
+      hidden
+    >
+      <button
+        class="admin-modal__backdrop"
+        type="button"
+        aria-label="Cerrar confirmación"
+        data-close-delete-modal
+      ></button>
+      <div class="admin-modal__dialog" role="document">
+        <div class="admin-modal__icon" aria-hidden="true">
+          <i class="fa-solid fa-triangle-exclamation"></i>
+        </div>
+        <h2 class="admin-modal__title" id="adminDeleteTitle">
+          ¿Eliminar producto?
+        </h2>
+        <p class="admin-modal__description" id="adminDeleteDescription">
+          Esta acción eliminará <strong data-delete-name></strong> del catálogo.
+          ¿Deseas continuar?
+        </p>
+        <form
+          class="admin-modal__actions"
+          data-delete-form
+          action="productos.html"
+          method="post"
+        >
+          <input type="hidden" name="id" data-delete-id />
+          <button
+            class="btn btn--outline"
+            type="button"
+            data-close-delete-modal
+          >
+            Cancelar
+          </button>
+          <button class="btn btn-danger" type="submit" data-delete-confirm>
+            <i class="fa-solid fa-trash-can" aria-hidden="true"></i>
+            Eliminar producto
+          </button>
+        </form>
+      </div>
+    </div>
+    <script src="../js/admin-delete-modal.js"></script>
+  </body>
+</html>
