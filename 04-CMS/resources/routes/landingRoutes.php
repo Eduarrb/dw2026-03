@@ -5,4 +5,6 @@
 
     defined("VIEW_LAND_PRODUCTOS") ? null : define("VIEW_LAND_PRODUCTOS", __DIR__ . DS . ".." . DS . "views" . DS . "landing" . DS . "productos");
 
+    defined("VIEW_AUTH") ? null : define("VIEW_AUTH", __DIR__ . DS . ".." . DS . "views" . DS . "landing" . DS . "auth");
+
 ?>

@@ -14,7 +14,12 @@
 			crossorigin="anonymous"
 			referrerpolicy="no-referrer"
 		/>
-		<link rel="stylesheet" href="css/estilos.css" />
-		<link rel="stylesheet" href="css/plantillas.css" />
+		<?php $url = getURL(); ?>
+
+		<?php if($url === '/auth/register' || $url === '/auth/login' || $url === '/auth/forgot') : ?>
+			<link rel="stylesheet" href="../css/estilos.css" />	
+		<?php else : ?>
+			<link rel="stylesheet" href="css/estilos.css" />	
+		<?php endif; ?>
 	</head>
 	<body>
