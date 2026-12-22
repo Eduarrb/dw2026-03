@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Categorías | MobiKit Admin</title>
+    <link rel="stylesheet" href="../css/estilos.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <div class="admin-shell">
+      <aside class="admin-sidebar">
+        <img class="admin-sidebar__logo" src="../img/logo.webp" alt="MobiKit" />
+        <a class="admin-sidebar__link" href="index.html">Dashboard</a>
+        <a class="admin-sidebar__link" href="productos.html">Productos</a>
+        <a
+          class="admin-sidebar__link admin-sidebar__link--active"
+          href="categorias.html"
+          >Categorías</a
+        >
+        <a class="admin-sidebar__link" href="compras.html">Compras</a>
+        <a class="admin-sidebar__link" href="../index.html">Ver tienda</a>
+      </aside>
+
+      <main class="admin-main">
+        <header class="page__header">
+          <div>
+            <h1 class="page__title">Categorías</h1>
+            <p class="page__subtitle">
+              Organiza el catálogo y facilita la búsqueda de productos.
+            </p>
+          </div>
+          <a class="btn btn-secondary" href="nueva-categoria.html">
+            <i class="fa-solid fa-plus" aria-hidden="true"></i>
+            Nueva categoría
+          </a>
+        </header>
+
+        <section class="panel">
+          <div class="admin-panel__heading">
+            <div>
+              <h2 class="panel__title">Listado de categorías</h2>
+              <p class="admin-panel__description">
+                Consulta, actualiza o elimina las categorías de tu tienda.
+              </p>
+            </div>
+            <span class="badge">4 categorías</span>
+          </div>
+
+          <div class="table-wrap admin-category__table">
+            <table class="table">
+              <thead>
+                <tr>
+                  <th>Categoría</th>
+                  <th>Slug</th>
+                  <th>Productos</th>
+                  <th>Estado</th>
+                  <th>Última actualización</th>
+                  <th>Acciones</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Fundas</td>
+                  <td>fundas</td>
+                  <td>8</td>
+                  <td><span class="badge badge--success">Activa</span></td>
+                  <td>20/11/2026</td>
+                  <td class="admin-category__actions">
+                    <a
+                      class="admin-action admin-action--view"
+                      href="ver-categoria.html?id=fundas"
+                      title="Ver categoría"
+                      aria-label="Ver categoría Fundas"
+                    >
+                      <i class="fa-solid fa-eye" aria-hidden="true"></i>
+                    </a>
+                    <a
+                      class="admin-action admin-action--edit"
+                      href="editar-categoria.html?id=fundas"
+                      title="Editar categoría"
+                      aria-label="Editar categoría Fundas"
+                    >
+                      <i
+                        class="fa-solid fa-pen-to-square"
+                        aria-hidden="true"
+                      ></i>
+                    </a>
+                    <a
+                      class="admin-action admin-action--delete"
+                      href="eliminar-categoria.html?id=fundas"
+                      title="Eliminar categoría"
+                      aria-label="Eliminar categoría Fundas"
+                      data-delete-trigger
+                      data-delete-name="Fundas"
+                      data-delete-id="fundas"
+                      data-delete-action="categorias.html"
+                    >
+                      <i class="fa-solid fa-trash-can" aria-hidden="true"></i>
+                    </a>
+                  </td>
+                </tr>
+                <tr>
+                  <td>Cargadores</td>
+                  <td>cargadores</td>
+                  <td>6</td>
+                  <td><span class="badge badge--success">Activa</span></td>
+                  <td>18/11/2026</td>
+                  <td class="admin-category__actions">
+                    <a
+                      class="admin-action admin-action--view"
+                      href="ver-categoria.html?id=cargadores"
+                      title="Ver categoría"
+                      aria-label="Ver categoría Cargadores"
+                    >
+                      <i class="fa-solid fa-eye" aria-hidden="true"></i>
+                    </a>
+                    <a
+                      class="admin-action admin-action--edit"
+                      href="editar-categoria.html?id=cargadores"
+                      title="Editar categoría"
+                      aria-label="Editar categoría Cargadores"
+                    >
+                      <i
+                        class="fa-solid fa-pen-to-square"
+                        aria-hidden="true"
+                      ></i>
+                    </a>
+                    <a
+                      class="admin-action admin-action--delete"
+                      href="eliminar-categoria.html?id=cargadores"
+                      title="Eliminar categoría"
+                      aria-label="Eliminar categoría Cargadores"
+                      data-delete-trigger
+                      data-delete-name="Cargadores"
+                      data-delete-id="cargadores"
+                      data-delete-action="categorias.html"
+                    >
+                      <i class="fa-solid fa-trash-can" aria-hidden="true"></i>
+                    </a>
+                  </td>
+                </tr>
+                <tr>
+                  <td>Audífonos</td>
+                  <td>audifonos</td>
+                  <td>4</td>
+                  <td><span class="badge badge--success">Activa</span></td>
+                  <td>16/11/2026</td>
+                  <td class="admin-category__actions">
+                    <a
+                      class="admin-action admin-action--view"
+                      href="ver-categoria.html?id=audifonos"
+                      title="Ver categoría"
+                      aria-label="Ver categoría Audífonos"
+                    >
+                      <i class="fa-solid fa-eye" aria-hidden="true"></i>
+                    </a>
+                    <a
+                      class="admin-action admin-action--edit"
+                      href="editar-categoria.html?id=audifonos"
+                      title="Editar categoría"
+                      aria-label="Editar categoría Audífonos"
+                    >
+                      <i
+                        class="fa-solid fa-pen-to-square"
+                        aria-hidden="true"
+                      ></i>
+                    </a>
+                    <a
+                      class="admin-action admin-action--delete"
+                      href="eliminar-categoria.html?id=audifonos"
+                      title="Eliminar categoría"
+                      aria-label="Eliminar categoría Audífonos"
+                      data-delete-trigger
+                      data-delete-name="Audífonos"
+                      data-delete-id="audifonos"
+                      data-delete-action="categorias.html"
+                    >
+                      <i class="fa-solid fa-trash-can" aria-hidden="true"></i>
+                    </a>
+                  </td>
+                </tr>
+                <tr>
+                  <td>Accesorios</td>
+                  <td>accesorios</td>
+                  <td>6</td>
+                  <td><span class="badge badge--draft">Borrador</span></td>
+                  <td>14/11/2026</td>
+                  <td class="admin-category__actions">
+                    <a
+                      class="admin-action admin-action--view"
+                      href="ver-categoria.html?id=accesorios"
+                      title="Ver categoría"
+                      aria-label="Ver categoría Accesorios"
+                    >
+                      <i class="fa-solid fa-eye" aria-hidden="true"></i>
+                    </a>
+                    <a
+                      class="admin-action admin-action--edit"
+                      href="editar-categoria.html?id=accesorios"
+                      title="Editar categoría"
+                      aria-label="Editar categoría Accesorios"
+                    >
+                      <i
+                        class="fa-solid fa-pen-to-square"
+                        aria-hidden="true"
+                      ></i>
+                    </a>
+                    <a
+                      class="admin-action admin-action--delete"
+                      href="eliminar-categoria.html?id=accesorios"
+                      title="Eliminar categoría"
+                      aria-label="Eliminar categoría Accesorios"
+                      data-delete-trigger
+                      data-delete-name="Accesorios"
+                      data-delete-id="accesorios"
+                      data-delete-action="categorias.html"
+                    >
+                      <i class="fa-solid fa-trash-can" aria-hidden="true"></i>
+                    </a>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+    </div>
+    <div
+      class="admin-modal"
+      data-delete-modal
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="adminDeleteTitle"
+      aria-describedby="adminDeleteDescription"
+      hidden
+    >
+      <button
+        class="admin-modal__backdrop"
+        type="button"
+        aria-label="Cerrar confirmación"
+        data-close-delete-modal
+      ></button>
+      <div class="admin-modal__dialog" role="document">
+        <div class="admin-modal__icon" aria-hidden="true">
+          <i class="fa-solid fa-triangle-exclamation"></i>
+        </div>
+        <h2 class="admin-modal__title" id="adminDeleteTitle">
+          ¿Eliminar categoría?
+        </h2>
+        <p class="admin-modal__description" id="adminDeleteDescription">
+          Esta acción eliminará <strong data-delete-name></strong> del catálogo.
+          ¿Deseas continuar?
+        </p>
+        <form
+          class="admin-modal__actions"
+          data-delete-form
+          action="categorias.html"
+          method="post"
+        >
+          <input type="hidden" name="id" data-delete-id />
+          <button
+            class="btn btn--outline"
+            type="button"
+            data-close-delete-modal
+          >
+            Cancelar
+          </button>
+          <button class="btn btn-danger" type="submit" data-delete-confirm>
+            <i class="fa-solid fa-trash-can" aria-hidden="true"></i>
+            Eliminar categoría
+          </button>
+        </form>
+      </div>
+    </div>
+    <script src="../js/admin-delete-modal.js"></script>
+  </body>
+</html>

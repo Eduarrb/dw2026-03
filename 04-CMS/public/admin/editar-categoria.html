@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Editar categoría | MobiKit Admin</title>
+    <link rel="stylesheet" href="../css/estilos.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <div class="admin-shell">
+      <aside class="admin-sidebar">
+        <img class="admin-sidebar__logo" src="../img/logo.webp" alt="MobiKit" />
+        <a class="admin-sidebar__link" href="index.html">Dashboard</a>
+        <a class="admin-sidebar__link" href="productos.html">Productos</a>
+        <a
+          class="admin-sidebar__link admin-sidebar__link--active"
+          href="categorias.html"
+          >Categorías</a
+        >
+        <a class="admin-sidebar__link" href="compras.html">Compras</a>
+        <a class="admin-sidebar__link" href="../index.html">Ver tienda</a>
+      </aside>
+
+      <main class="admin-main">
+        <header class="page__header">
+          <div>
+            <p class="page__subtitle">Catálogo / Categorías / Editar</p>
+            <h1 class="page__title">Editar categoría</h1>
+            <p class="page__subtitle">
+              Actualiza los datos de la categoría Fundas.
+            </p>
+          </div>
+          <a class="btn btn--outline" href="categorias.html">
+            <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
+            Volver a categorías
+          </a>
+        </header>
+
+        <section class="panel">
+          <form
+            class="category-form"
+            action="categorias.html?id=fundas"
+            method="post"
+          >
+            <input type="hidden" name="id" value="fundas" />
+            <div class="category-form__field">
+              <label class="category-form__label" for="categoryName"
+                >Nombre de la categoría</label
+              >
+              <input
+                class="category-form__input"
+                id="categoryName"
+                name="name"
+                type="text"
+                value="Fundas"
+                required
+              />
+            </div>
+            <div class="category-form__field">
+              <label class="category-form__label" for="categorySlug"
+                >Slug</label
+              >
+              <input
+                class="category-form__input"
+                id="categorySlug"
+                name="slug"
+                type="text"
+                value="fundas"
+                pattern="[a-z0-9-]+"
+                required
+              />
+            </div>
+            <div class="category-form__field">
+              <label class="category-form__label" for="categoryStatus"
+                >Estado</label
+              >
+              <select
+                class="category-form__select"
+                id="categoryStatus"
+                name="status"
+                required
+              >
+                <option value="active" selected>Activa</option>
+                <option value="draft">Borrador</option>
+              </select>
+            </div>
+            <div class="category-form__field">
+              <label class="category-form__label" for="categoryOrder"
+                >Orden de aparición</label
+              >
+              <input
+                class="category-form__input"
+                id="categoryOrder"
+                name="order"
+                type="number"
+                min="1"
+                step="1"
+                value="1"
+                required
+              />
+            </div>
+            <div class="category-form__field category-form__field--wide">
+              <label class="category-form__label" for="categoryDescription"
+                >Descripción</label
+              >
+              <textarea
+                class="category-form__textarea"
+                id="categoryDescription"
+                name="description"
+                required
+              >
+Protección y diseño para tu smartphone.</textarea>
+            </div>
+            <div class="category-form__footer">
+              <a class="btn btn--outline" href="categorias.html">Cancelar</a>
+              <button class="btn btn-secondary" type="submit">
+                <i class="fa-solid fa-pen-to-square" aria-hidden="true"></i>
+                Guardar cambios
+              </button>
+            </div>
+          </form>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
