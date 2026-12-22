@@ -4,79 +4,17 @@
 
 	<?php include VIEW_ADMIN_LAYOUT . DS . "aside.php"; ?>
 	
-			<main class="admin-main">
-        <header class="page__header">
-          <div>
-            <h1 class="page__title">Dashboard</h1>
-            <p class="page__subtitle">Resumen de tu tienda.</p>
-          </div>
-        </header>
-        <section class="stats">
-          <div class="panel stat">
-            <span class="stat__label">Ventas del mes</span
-            ><strong class="stat__value">S/ 8,450</strong>
-          </div>
-          <div class="panel stat">
-            <span class="stat__label">Pedidos</span
-            ><strong class="stat__value">128</strong>
-          </div>
-          <div class="panel stat">
-            <span class="stat__label">Clientes</span
-            ><strong class="stat__value">86</strong>
-          </div>
-          <div class="panel stat">
-            <span class="stat__label">Productos</span
-            ><strong class="stat__value">24</strong>
-          </div>
-        </section>
-        <section class="panel chart-card">
-          <div class="chart-card__header">
-            <div>
-              <h2 class="panel__title">Ventas por mes</h2>
-              <p class="chart-card__description">
-                Evolución de las ventas acumuladas durante el año.
-              </p>
-            </div>
-            <span class="badge">2026</span>
-          </div>
-          <div class="chart-card__canvas">
-            <canvas
-              id="salesChart"
-              role="img"
-              aria-label="Gráfico de ventas mensuales"
-            ></canvas>
-          </div>
-        </section>
-        <section class="panel">
-          <h2 class="panel__title">Últimas compras</h2>
-          <div class="table-wrap">
-            <table class="table">
-              <thead>
-                <tr>
-                  <th>Pedido</th>
-                  <th>Cliente</th>
-                  <th>Total</th>
-                  <th>Estado</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td>#MK-1028</td>
-                  <td>María López</td>
-                  <td>S/ 85.00</td>
-                  <td><span class="badge">Pagado</span></td>
-                </tr>
-                <tr>
-                  <td>#MK-1027</td>
-                  <td>Juan Pérez</td>
-                  <td>S/ 42.00</td>
-                  <td><span class="badge">Enviado</span></td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-        </section>
-      </main>
+	<main class="admin-main">
+
+		<?php include VIEW_ADMIN_DASHBOARD . DS . "header.php";  ?>
+
+		<?php include VIEW_ADMIN_DASHBOARD . DS . "stats.php";  ?>
+
+		<?php include VIEW_ADMIN_DASHBOARD . DS . "chart.php";  ?>
+
+		<?php include VIEW_ADMIN_DASHBOARD . DS . "panel.php";  ?>
+
+	</main>
     </div>
     <script>
       const salesChart = document.getElementById("salesChart");
