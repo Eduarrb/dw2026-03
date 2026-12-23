@@ -17,6 +17,17 @@
     }
 }
 
+.alerta {
+    font-family: v.$font-inter;
+    font-size: 1.4rem;
+    &.error {
+        color: v.$color-rojo;
+    }
+    &.exito {
+        color: v.$color-verde;
+    }
+}
+
 .btn {
     font-size: 2rem;
     font-family: v.$font-inter;

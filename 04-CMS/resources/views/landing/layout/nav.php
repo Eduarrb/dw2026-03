@@ -1,10 +1,20 @@
 <nav class="nav">
     <div class="nav__container container pl-2 pr-2">
         <div class="nav__container__logoBox">
-            <img src="img/logo.webp" alt="MobiKit Logo" class="nav__container__logoBox--img" />
+            <?php $url = getURL(); ?>
+
+            <?php if($url === '/auth/register' || $url === '/auth/login' || $url === '/auth/forgot') : ?>
+                <img src="../img/logo.webp" alt="MobiKit Logo" class="nav__container__logoBox--img" />
+            <?php else : ?>
+                <img src="img/logo.webp" alt="MobiKit Logo" class="nav__container__logoBox--img" />
+            <?php endif; ?>
         </div>
         <div class="nav__container__menu">
-            <a href="./" class="nav__container__menu--link active">Inicio</a>
+            <?php if($url === '/auth/register' || $url === '/auth/login' || $url === '/auth/forgot') : ?>
+                <a href="../" class="nav__container__menu--link active">Inicio</a>
+            <?php else : ?>
+                <a href="./" class="nav__container__menu--link active">Inicio</a>
+            <?php endif; ?>
             <a href="/productos" class="nav__container__menu--link">Productos</a>
             <a href="/contacto" class="nav__container__menu--link">Contacto</a>
         </div>

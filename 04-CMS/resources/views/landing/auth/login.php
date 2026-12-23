@@ -1,5 +1,5 @@
 <section class="auth panel">
-    <img class="auth__brand" src="img/logo.webp" alt="MobiKit" />
+    <img class="auth__brand" src="../img/logo.webp" alt="MobiKit" />
     <h1 class="page__title">Bienvenido</h1>
     <p class="page__subtitle mb-2">Ingresa a tu cuenta MobiKit.</p>
     <form class="auth__form">

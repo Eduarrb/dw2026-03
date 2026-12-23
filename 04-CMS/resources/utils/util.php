@@ -13,4 +13,5 @@
     function redirect(String $url) {
         header("Location: $url");
     }
+
 ?>

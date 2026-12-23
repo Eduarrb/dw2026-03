@@ -10,7 +10,7 @@
 
 			<?php 
 				if($url === '/auth/' || $url === '/auth/index.php' || $url === '/auth') {
-					redirect("/auth/register");
+					redirect("/auth/login");
 				} 
 			?>
 
